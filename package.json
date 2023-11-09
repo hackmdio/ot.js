@@ -1,10 +1,10 @@
 {
-  "name": "ot",
+  "name": "@hackmd/ot",
   "description": "Collaborative editing using operational transformation",
   "keywords": [
     "operational transformation"
   ],
-  "version": "0.0.21",
+  "version": "0.1.0",
   "author": "Tim Baumann <tim@timbaumann.info> (http://timbaumann.info), Max Wu <jackymaxj@gmail.com>",
   "homepage": "http://operational-transformation.github.com",
   "repository": {
@@ -28,7 +28,8 @@
     "typescript": "5.2.2"
   },
   "scripts": {
-    "test": "grunt jshint nodeunit qunit"
+    "test": "grunt jshint nodeunit qunit",
+    "build": "grunt"
   },
   "licenses": [
     {

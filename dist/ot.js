@@ -1,10 +1,10 @@
 /*
  *    /\
- *   /  \ ot 0.0.21
+ *   /  \ @hackmd/ot 0.1.0
  *  /    \ http://operational-transformation.github.com
  *  \    /
- *   \  / (c) 2012-2022 Tim Baumann <tim@timbaumann.info> (http://timbaumann.info), Max Wu <jackymaxj@gmail.com>
- *    \/ ot may be freely distributed under the MIT license.
+ *   \  / (c) 2012-2023 Tim Baumann <tim@timbaumann.info> (http://timbaumann.info), Max Wu <jackymaxj@gmail.com>
+ *    \/ @hackmd/ot may be freely distributed under the MIT license.
  */
 
 if (typeof ot === 'undefined') {
