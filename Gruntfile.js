@@ -71,7 +71,8 @@ module.exports = function (grunt) {
         eqnull: true,
         node: true,
         browser: true,
-        strict: false
+        strict: false,
+        esversion: 8,
       }
     }
   });
